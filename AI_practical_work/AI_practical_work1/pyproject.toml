@@ -1,0 +1,18 @@
+[project]
+name = "gpt-with-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chainlit>=2.11.1",
+    "openai-agents>=0.19.4",
+    "python-dotenv>=1.2.2",
+]
+
+[project.scripts]
+gpt-with-python = "gpt_with_python:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
